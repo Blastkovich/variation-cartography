@@ -1,0 +1,9 @@
+anthropic
+sentence-transformers
+scikit-learn
+umap-learn
+hdbscan
+matplotlib
+numpy
+pandas
+tabulate

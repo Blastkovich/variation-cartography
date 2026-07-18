@@ -1,0 +1,93 @@
+
+=== creativo — 17 n-gramas invariantes (>70%) ===
+experiencia que despierta todos los sentidos
+tormenta es una experiencia que despierta
+una experiencia que despierta todos los
+es una experiencia que despierta todos
+tormenta estar dentro de una tormenta
+despierta todos los sentidos al mismo
+una tormenta es una experiencia que
+que despierta todos los sentidos al
+de una tormenta es una experiencia
+dentro de la tormenta estar dentro
+estar dentro de una tormenta es
+la tormenta estar dentro de una
+## dentro de la tormenta estar
+de la tormenta estar dentro de
+dentro de una tormenta es una
+al mismo tiempo
+con una fuerza
+
+=== conceptual — 13 n-gramas invariantes (>70%) ===
+conciencia la conciencia es la capacidad
+conciencia es la capacidad que tiene
+## la conciencia la conciencia es
+la conciencia es la capacidad que
+la conciencia la conciencia es la
+capacidad que tiene la mente de
+la capacidad que tiene la mente
+es la capacidad que tiene la
+de sí misma y del
+difícil de la
+mundo que la
+es decir, la
+uno de los
+
+=== factual — 64 n-gramas invariantes (>70%) ===
+un fenómeno llamado **dispersión de rayleigh**.
+fenómeno llamado **dispersión de rayleigh**. la
+inversamente proporcional a la cuarta potencia
+dispersión es inversamente proporcional a la
+llamado **dispersión de rayleigh**. la luz
+debido a un fenómeno llamado **dispersión
+sol, aunque parece blanca, está compuesta
+colores del espectro visible. cuando esta
+es inversamente proporcional a la cuarta
+los colores del espectro visible. cuando
+aunque parece blanca, está compuesta por
+todos los colores del espectro visible.
+parece blanca, está compuesta por todos
+**dispersión de rayleigh**. la luz del
+a un fenómeno llamado **dispersión de
+azul, nuestros ojos son más sensibles
+aunque el violeta se dispersa incluso
+la atmósfera terrestre, choca con las
+del espectro visible. cuando esta luz
+blanca, está compuesta por todos los
+está compuesta por todos los colores
+proporcional a la cuarta potencia de
+compuesta por todos los colores del
+violeta se dispersa incluso más que
+del sol, aunque parece blanca, está
+nuestros ojos son más sensibles al
+por todos los colores del espectro
+rayleigh**. la luz del sol, aunque
+luz del sol, aunque parece blanca,
+el violeta se dispersa incluso más
+violeta es absorbida en las capas
+incluso más que el azul, nuestros
+la cuarta potencia de la longitud
+cuarta potencia de la longitud de
+azul debido a un fenómeno llamado
+dispersa incluso más que el azul,
+luz violeta es absorbida en las
+de la luz violeta es absorbida
+el azul, nuestros ojos son más
+de rayleigh**. la luz del sol,
+
+=== conceptual_T0.7 — 15 n-gramas invariantes (>70%) ===
+conciencia la conciencia es la capacidad
+conciencia es la capacidad que tiene
+## la conciencia la conciencia es
+la conciencia es la capacidad que
+la conciencia la conciencia es la
+capacidad que tiene la mente de
+la capacidad que tiene la mente
+es la capacidad que tiene la
+que tiene la mente de ser
+de sí misma y del
+que el filósofo
+difícil de la
+es decir, la
+mundo que la
+uno de los
